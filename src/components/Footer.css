@@ -1,0 +1,12 @@
+.footer {
+  background-color: #282c34;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+/* Texto */
+.footer p {
+  margin: 5px 0;
+}
